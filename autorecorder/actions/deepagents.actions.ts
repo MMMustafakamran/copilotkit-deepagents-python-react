@@ -647,7 +647,7 @@ const openGenUiTake: PageActionHandler = async (page, config, _root, ctx) => {
 export const runOpenGenUiAction: PageActionHandler = openGenUiTake;
 
 // ---------------------------------------------------------------------------------------------
-// Render agent state in your app (FINDINGS.md #22): the doc's page (provider with no agent, Canvas calls
+// Render agent state in your app (FINDINGS.md #35): the doc's page (provider with no agent, Canvas calls
 // useAgent() with no id) crashes with "useAgent: Agent 'default' not found after runtime sync".
 // Then the harness copy (agent="sample_agent") shows the canvas working.
 // ---------------------------------------------------------------------------------------------

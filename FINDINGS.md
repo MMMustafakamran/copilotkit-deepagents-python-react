@@ -97,6 +97,7 @@ Statuses in `assignment.json` marked `"probed": false` are not yet confirmed by 
 - **#30** Open Generative UI: the `openGenerativeUI` runtime snippet, the `<CopilotChat />` page and the `sandboxFunctions` provider snippet show no code for Deep Agents (built from the page's text, `ADDED:`).
 - **#31** Headless Interrupts / Governed Action Approval UI: neither page gives an agent or a page around its snippets (the useInterrupt page's agent and a `create_deep_agent` around `send_email` are `ADDED:`); the `useHeadlessInterrupt` hook section shows no code.
 - **#32** HITL Overview: the `useHumanInTheLoop` pattern ("The sample imports `TimePickerCard` from its own file") shows no code for Deep Agents; only the `useInterrupt` steps carry code.
+- **#35** Render agent state in your app: the page's provider has no `agent` and `Canvas` calls `useAgent()` with no id, so it looks for a `default` agent the quickstart never registers; the harness copy sets `agent="sample_agent"`.
 
 ## Build-only
 

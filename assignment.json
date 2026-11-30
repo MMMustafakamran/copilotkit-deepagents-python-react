@@ -704,7 +704,7 @@
    "notes": [],
    "links": [],
    "probed": false,
-   "linkedFrom": "linked from Headless UI and Shared State"
+   "reachableVia": "/deepagents/custom-look-and-feel/headless-ui, /deepagents/shared-state (\"Programmatic control\")"
   },
   {
    "id": "a2ui-styling",
@@ -719,7 +719,7 @@
    "notes": [],
    "links": [],
    "probed": false,
-   "linkedFrom": "linked from A2UI"
+   "reachableVia": "/deepagents/generative-ui/a2ui"
   },
   {
    "id": "a2ui-advanced",
@@ -734,7 +734,7 @@
    "notes": [],
    "links": [],
    "probed": false,
-   "linkedFrom": "linked from Fixed Schema A2UI"
+   "reachableVia": "/deepagents/generative-ui/a2ui/fixed-schema"
   },
   {
    "id": "agent-config",
@@ -753,7 +753,7 @@
    ],
    "links": [],
    "probed": false,
-   "linkedFrom": "linked from Inspector"
+   "reachableVia": "/deepagents/inspector"
   },
   {
    "id": "inspector",
