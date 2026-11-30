@@ -1,0 +1,12 @@
+// Doc: https://docs.copilotkit.ai/deepagents/quickstart ("Configure CopilotKit Provider", app/providers.tsx), verbatim.
+"use client";
+
+import { CopilotKitProvider } from "@copilotkit/react-core/v2";
+
+export function Providers({ children }: { children: React.ReactNode }) {
+  return (
+    <CopilotKitProvider runtimeUrl="/api/copilotkit" agentId="sample_agent" useSingleEndpoint={false}>
+      {children}
+    </CopilotKitProvider>
+  );
+}

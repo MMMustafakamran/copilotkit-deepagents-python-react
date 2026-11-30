@@ -1,0 +1,19 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Doc (quickstart, "Add necessary dependencies", Python tab): uv add deepagents copilotkit langchain-openai
+# Doc (quickstart, "Create your Deep Agent", FastAPI tab): uv add ag-ui-langgraph fastapi uvicorn
+dependencies = [
+    "deepagents",
+    "copilotkit",
+    "langchain-openai",
+    "ag-ui-langgraph",
+    "fastapi",
+    "uvicorn",
+    # ADDED: the Python tab serves the agent with the LangGraph CLI (`langgraph dev`, langgraph.json); the page
+    # starts it with `npx @langchain/langgraph-cli dev` and never names the Python CLI install.
+    "langgraph-cli[inmem]",
+    # CHANGED: langgraph dev on Windows needs colorama for its console logs (local runs only)
+    "colorama; sys_platform == 'win32'",
+]

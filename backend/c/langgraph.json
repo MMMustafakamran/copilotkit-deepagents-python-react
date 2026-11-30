@@ -1,0 +1,13 @@
+{
+  "python_version": "3.12",
+  "dockerfile_lines": [],
+  "dependencies": ["."],
+  "package_manager": "uv",
+  "graphs": {
+    "shared_state": "./shared_state.py:agent",
+    "state_streaming": "./state_streaming.py:agent",
+    "interrupt_agent": "./interrupt_agent.py:agent",
+    "governed_actions": "./governed_actions.py:agent"
+  },
+  "env": ".env"
+}
