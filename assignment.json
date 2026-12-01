@@ -1,7 +1,7 @@
 {
  "framework": "Deep Agents (Python)",
  "ui": "react",
- "repo": "copilotkit-deepagents-react",
+ "repo": "copilotkit-deepagents-python-react",
  "docBase": "https://docs.copilotkit.ai/deepagents/",
  "versions": {
   "@copilotkit/react-core": "1.90.2",
